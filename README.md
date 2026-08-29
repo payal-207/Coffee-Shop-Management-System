@@ -146,43 +146,43 @@ The backend provides REST APIs for:
 
 ### 🏠 Home Page
 
-![Home Page](screenshots/1_home.png)
+![Home Page](Screenshots/1_home.png)
 
 ### 🔐 Login Page
 
-![Login Page](screenshots/2_login.png)
+![Login Page](Screenshots/2_login.png)
 
 ### ☕ Coffee Menu
 
-![Coffee Menu](screenshots/3_menu.png)
+![Coffee Menu](Screenshots/3_menu.png)
 
 ### 🛒 Cart
 
-![Cart](screenshots/4_cart.png)
+![Cart](Screenshots/4_cart.png)
 
 ### 💳 Checkout
 
-![Checkout](screenshots/5_checkout.png)
+![Checkout](Screenshots/5_checkout.png)
 
 ### 👨‍💼 Admin Page
 
-![Admin Page](screenshots/6_adminpage.png)
+![Admin Page](Screenshots/6_adminpage.png)
 
 ### ☕ Add Coffee
 
-![Add Coffee](screenshots/7_addCoffee.png)
+![Add Coffee](Screenshots/7_addCoffee.png)
 
 ### ⚙️ Manage Coffee
 
-![Manage Coffee](screenshots/8_manage.png)
+![Manage Coffee](Screenshots/8_manage.png)
 
 ### 📦 Orders
 
-![Orders](screenshots/9_orders.png)
+![Orders](Screenshots/9_orders.png)
 
 ### 📋 All Orders
 
-![All Orders](screenshots/10_All_orders.png)
+![All Orders](Screenshots/10_All_orders.png)
 
 ## 🚀 How to Run
 
